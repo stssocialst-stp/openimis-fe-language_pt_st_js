@@ -3067,5 +3067,7 @@
   "medical.ageCategory": "Categoria de idade *",
   "policy.policies.enrolmentDate": "Data de adesão",
   "invoice.status.PAID": "Pago",
-  "bill.status.PAID": "Pago"
+  "bill.status.PAID": "Pago",
+  "core.mutation.toast.success": "concluído com sucesso",
+  "core.mutation.toast.error": "a operação falhou"
 }
