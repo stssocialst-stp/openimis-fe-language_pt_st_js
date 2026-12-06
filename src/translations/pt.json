@@ -3069,5 +3069,7 @@
   "invoice.status.PAID": "Pago",
   "bill.status.PAID": "Pago",
   "core.mutation.toast.success": "concluído com sucesso",
-  "core.mutation.toast.error": "a operação falhou"
+  "core.mutation.toast.error": "a operação falhou",
+  "location.locations.quickSearch.placeholder": "Filtrar por código ou nome...",
+  "core.menu.search.placeholder": "Pesquisar no menu..."
 }
