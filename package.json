@@ -1,9 +1,9 @@
 {
   "name": "@stssocialst-stp/fe-language_pt_st",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "license": "AGPL-3.0-only",
   "description": "openIMIS Portuguese translations of reference modules",
-   "repository": {
+  "repository": {
     "type": "git",
     "url": "https://github.com/stssocialst-stp/openimis-fe-language_pt_st_js"
   },
@@ -48,6 +48,5 @@
   "files": [
     "dist"
   ],
-  "dependencies": {
-  }
+  "dependencies": {}
 }
