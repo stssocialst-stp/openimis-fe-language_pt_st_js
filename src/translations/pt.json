@@ -3128,5 +3128,6 @@
   "TicketPriorityPicker.placeholder": "Selecionar prioridade",
   "ticket.reporter": "Reclamante",
   "validation_import_group_valid_items.tasks.title": "Validação de Importação — Famílias (Válidos)",
-  "validation_import_group_invalid_items.tasks.title": "Validação de Importação — Famílias (Inválidos)"
+  "validation_import_group_invalid_items.tasks.title": "Validação de Importação — Famílias (Inválidos)",
+  "socialProtection.benefitPlan.searcherResultsTitleHistory": "{benefitPlansHistoryTotalCount} Registos históricos encontrados"
 }
