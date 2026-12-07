@@ -560,7 +560,7 @@
   "location.healthFacilitySubLevel.I": "Integrado",
   "location.healthFacilitySubLevel.N": "Sem subnível",
   "location.healthFacilitySubLevel.R": "Referência",
-  "location.healthFacilityLegalForm": "Forma jurídica da organização de cuidados de saúde",
+  "location.healthFacilityLegalForm": "Forma jurídica",
   "location.healthFacilityLegalForm.null": "todos",
   "location.healthFacilityLegalForm.C": "Caridade",
   "location.healthFacilityLegalForm.D": "Organização distrital ",
