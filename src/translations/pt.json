@@ -3107,5 +3107,6 @@
   "home.tasks.empty": "Sem tarefas pendentes no momento.",
   "home.recent.title": "Recentes",
   "home.recent.empty": "Sem atividade recente registada.",
-  "home.chart.title": "Evolução de Pagamentos por Mês"
+  "home.chart.title": "Evolução de Pagamentos por Mês",
+  "core.action.view": "Visualizar"
 }
